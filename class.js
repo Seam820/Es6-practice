@@ -1,4 +1,4 @@
-class Student{
+class Student{ 
     constructor(sID, sName){
         this.id = sID;
         this.name = sName;
